@@ -109,7 +109,7 @@ export function DeveloperHero() {
                 <a href="https://github.com/Ashu-1104" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-zinc-500 hover:text-emerald-500 transition-colors">
                   <GithubIcon size={20} />
                 </a>
-                <a href="https://www.linkedin.com/in/ashutosh-tiwari-397206237" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-zinc-500 hover:text-emerald-500 transition-colors">
+                <a href="https://www.linkedin.com/in/ashutosh-tiwari11" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-zinc-500 hover:text-emerald-500 transition-colors">
                   <LinkedinIcon size={20} />
                 </a>
                 <a href="mailto:ashutoshtiwari110504@gmail.com" aria-label="Email" className="text-zinc-500 hover:text-emerald-500 transition-colors">

@@ -58,7 +58,7 @@ const COMMANDS: Record<string, { help: string; run: () => ReactNode }> = {
     run: () => (
       <div className="space-y-1">
         <div>email    {link('mailto:ashutoshtiwari110504@gmail.com', 'ashutoshtiwari110504@gmail.com')}</div>
-        <div>linkedin {link('https://www.linkedin.com/in/ashutosh-tiwari-397206237', 'ashutosh-tiwari')}</div>
+        <div>linkedin {link('https://www.linkedin.com/in/ashutosh-tiwari11', 'ashutosh-tiwari11')}</div>
         <div>github   {link('https://github.com/Ashu-1104', 'Ashu-1104')}</div>
       </div>
     ),

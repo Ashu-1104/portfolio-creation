@@ -84,7 +84,7 @@ export default function RootLayout({
               worksFor: { '@type': 'Organization', name: 'Softaculous Ltd.' },
               alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Mumbai' },
               knowsAbout: ['React', 'Next.js', 'TypeScript', 'Node.js', 'MongoDB', 'PostgreSQL', 'Linux', 'Server security'],
-              sameAs: ['https://github.com/Ashu-1104', 'https://www.linkedin.com/in/ashutosh-tiwari-397206237'],
+              sameAs: ['https://github.com/Ashu-1104', 'https://www.linkedin.com/in/ashutosh-tiwari11'],
             }),
           }}
         />

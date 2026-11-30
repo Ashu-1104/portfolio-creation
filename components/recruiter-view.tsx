@@ -53,7 +53,7 @@ Experience (1.5+ years):
 Top skills: React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Tailwind CSS, PHP, Linux
 Education: B.Sc. Information Technology, Mumbai University (2022 - 2025)
 Email: ashutoshtiwari110504@gmail.com | Phone: +91 9096452696
-LinkedIn: https://www.linkedin.com/in/ashutosh-tiwari-397206237
+LinkedIn: https://www.linkedin.com/in/ashutosh-tiwari11
 GitHub: https://github.com/Ashu-1104
 Portfolio: https://v0-ashutoshtiwari.vercel.app`;
 
@@ -163,7 +163,7 @@ export function RecruiterView() {
                   <CopySummary />
                   <a href="mailto:ashutoshtiwari110504@gmail.com" className="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md border border-zinc-700 text-zinc-200 text-sm hover:border-emerald-500"><Mail size={15} /> Email</a>
                   <a href="https://wa.me/919096452696" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md border border-zinc-700 text-zinc-200 text-sm hover:border-emerald-500"><MessageSquare size={15} /> WhatsApp</a>
-                  <a href="https://www.linkedin.com/in/ashutosh-tiwari-397206237" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md border border-zinc-700 text-zinc-200 text-sm hover:border-emerald-500">LinkedIn</a>
+                  <a href="https://www.linkedin.com/in/ashutosh-tiwari11" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md border border-zinc-700 text-zinc-200 text-sm hover:border-emerald-500">LinkedIn</a>
                   <button onClick={() => { setOpen(false); setTimeout(() => window.dispatchEvent(new Event('open-card')), 250); }} className="col-span-2 inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-md border border-zinc-700 text-zinc-200 text-sm hover:border-emerald-500"><IdCard size={15} /> Business card (QR)</button>
                 </div>
               </div>
