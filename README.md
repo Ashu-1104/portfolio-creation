@@ -171,8 +171,8 @@ Every update to the `main` branch can be connected to an automatic deployment wo
 ## 🔗 Links
 
 - **GitHub:** https://github.com/Ashu-1104
-- **LinkedIn:** https://www.linkedin.com/
-- **Portfolio:** https://github.com/Ashu-1104/portfolio-creation
+- **LinkedIn:** https://www.linkedin.com/in/ashutosh-tiwari11
+- **Portfolio:** https://v0-ashutoshtiwari.vercel.app
 
 ## 📄 License
 
