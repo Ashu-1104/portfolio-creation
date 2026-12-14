@@ -96,8 +96,8 @@ export function TimeMachine() {
   };
 
   return (
-    <section ref={section} id="journey" className="relative" style={{ height: `${UNITS * VH_PER_UNIT + 100}vh` }}>
-      <div className="sticky top-0 h-[100svh] flex flex-col px-4 sm:px-6 pt-20 pb-5">
+    <section ref={section} id="journey" className="relative" style={{ height: `calc(${UNITS * VH_PER_UNIT + 100} * var(--screen) / 100)` }}>
+      <div className="sticky top-[calc((100svh-var(--screen))/2)] h-[var(--screen)] flex flex-col px-4 sm:px-6 pt-20 pb-5">
         <div className="max-w-6xl w-full mx-auto flex flex-col flex-1 min-h-0">
           <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 mb-4">
             <div>

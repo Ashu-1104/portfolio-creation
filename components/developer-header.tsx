@@ -56,24 +56,24 @@ export function DeveloperHeader() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-8 tight:gap-4">
           {navItems.map((item) => (
             <Link
               key={item.label}
               href={item.href}
               className="text-sm font-medium text-zinc-400 hover:text-emerald-500 transition-colors font-mono"
             >
-              <span className="text-emerald-500/50 mr-1">0{navItems.indexOf(item) + 1}.</span>
+              <span className="tight:hidden text-emerald-500/50 mr-1">0{navItems.indexOf(item) + 1}.</span>
               {item.label}
             </Link>
           ))}
           <button
             type="button"
             onClick={openPalette}
-            className="flex items-center gap-2 h-9 px-3 rounded-md border border-zinc-800 text-zinc-500 hover:text-emerald-500 hover:border-emerald-500/40 transition-colors text-xs"
+            className="flex items-center gap-2 h-9 px-3 tight:px-2.5 rounded-md border border-zinc-800 text-zinc-500 hover:text-emerald-500 hover:border-emerald-500/40 transition-colors text-xs"
             aria-label="Open command palette"
           >
-            <Search size={14} /> <kbd className="font-mono">Ctrl K</kbd>
+            <Search size={14} /> <kbd className="tight:hidden font-mono">Ctrl K</kbd>
           </button>
           <button type="button" onClick={openBusinessCard} aria-label="Share my business card" title="My business card" className="w-9 h-9 flex items-center justify-center rounded-md border border-zinc-800 text-zinc-400 hover:text-emerald-500 hover:border-emerald-500/40 transition-colors"><IdCard size={16} /></button>
           <SoundToggle />
@@ -89,11 +89,10 @@ export function DeveloperHeader() {
         </nav>
 
         {/* Mobile Toggle */}
-        <div className="lg:hidden flex items-center gap-3">
-          <button type="button" onClick={openPalette} aria-label="Open command palette" className="w-9 h-9 flex items-center justify-center rounded-md border border-zinc-800 text-zinc-400"><Search size={16} /></button>
-          <button type="button" onClick={openBusinessCard} aria-label="Share my business card" title="My business card" className="w-9 h-9 flex items-center justify-center rounded-md border border-zinc-800 text-zinc-400 hover:text-emerald-500 hover:border-emerald-500/40 transition-colors"><IdCard size={16} /></button>
-          <SoundToggle />
-          <ThemeToggle />
+        <div className="lg:hidden flex items-center gap-4">
+          <Link href="#contact" className="px-4 py-2 bg-zinc-100 text-zinc-950 rounded-md text-sm font-bold hover:bg-emerald-500 transition-colors">
+            Connect
+          </Link>
           <button
             className="text-zinc-100"
             onClick={() => setIsOpen(!isOpen)}
@@ -118,6 +117,12 @@ export function DeveloperHeader() {
               {item.label}
             </Link>
           ))}
+          <div className="flex items-center gap-3 pt-4 border-t border-zinc-800">
+            <button type="button" onClick={() => { setIsOpen(false); openPalette(); }} aria-label="Open command palette" className="w-9 h-9 flex items-center justify-center rounded-md border border-zinc-800 text-zinc-400"><Search size={16} /></button>
+            <button type="button" onClick={() => { setIsOpen(false); openBusinessCard(); }} aria-label="Share my business card" title="My business card" className="w-9 h-9 flex items-center justify-center rounded-md border border-zinc-800 text-zinc-400 hover:text-emerald-500 hover:border-emerald-500/40 transition-colors"><IdCard size={16} /></button>
+            <SoundToggle />
+            <ThemeToggle />
+          </div>
         </div>
       )}
     </header>

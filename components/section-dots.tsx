@@ -26,7 +26,7 @@ export function SectionDots() {
     return () => window.removeEventListener('scroll', update);
   }, []);
   return (
-    <nav className="hidden xl:flex fixed right-5 top-1/2 -translate-y-1/2 z-40 flex-col gap-3" aria-label="Sections">
+    <nav className="flex lg:hidden xl:flex fixed right-1.5 xl:right-5 top-1/2 -translate-y-1/2 z-40 flex-col gap-2 xl:gap-3" aria-label="Sections">
       {SECTIONS.map(([id, label]) => {
         const on = id === active;
         return (

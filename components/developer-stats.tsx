@@ -30,7 +30,7 @@ function Counter({ value, decimals, suffix }: { value: number; decimals: number;
 export function DeveloperStats() {
   return (
     <section aria-label="At a glance" className="px-6">
-      <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-px bg-zinc-800 border border-zinc-800 rounded-2xl overflow-hidden">
+      <div className="max-w-5xl mx-auto grid grid-cols-3 gap-px bg-zinc-800 border border-zinc-800 rounded-2xl overflow-hidden">
         {stats.map((s, i) => (
           <motion.div
             key={s.label}
@@ -38,12 +38,12 @@ export function DeveloperStats() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.08 }}
-            className="spotlight p-6 md:p-8 bg-[var(--panel)]"
+            className="spotlight p-4 sm:p-6 md:p-8 bg-[var(--panel)]"
           >
-            <p className="text-4xl md:text-5xl font-black text-zinc-100 tracking-tight">
+            <p className="text-3xl sm:text-4xl md:text-5xl font-black text-zinc-100 tracking-tight">
               <Counter value={s.value} decimals={s.decimals} suffix={s.suffix} />
             </p>
-            <p className="mt-2 font-mono text-[11px] text-zinc-500 uppercase tracking-wider">{s.label}</p>
+            <p className="mt-2 font-mono text-[9px] sm:text-[11px] text-zinc-500 uppercase tracking-wider">{s.label}</p>
           </motion.div>
         ))}
       </div>

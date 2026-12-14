@@ -20,7 +20,7 @@ export function DeveloperFooter() {
     <footer className="relative h-[340px] md:h-[380px] overflow-hidden border-t border-zinc-900">
       {/* glowing 3D wave grid that ripples under the mouse */}
       <WaveFooter />
-      <div className="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center gap-6 pointer-events-none">
+      <div className="relative z-10 h-full max-w-5xl mx-auto px-6 pb-14 md:pb-0 flex flex-col items-center justify-center gap-6 pointer-events-none">
         {/* floating AT badge */}
         <span className="footer-badge w-16 h-16 rounded-full bg-zinc-950 border-[3px] border-emerald-500 shadow-[0_0_40px_rgba(16,185,129,0.45)] flex items-center justify-center font-black text-2xl tracking-tighter">
           <span className="text-zinc-100">A</span><span className="text-emerald-500">T</span>
@@ -37,7 +37,7 @@ export function DeveloperFooter() {
             <Mail size={20} />
           </a>
         </div>
-        <p className="text-zinc-600 text-xs font-mono uppercase tracking-widest text-center">
+        <p className="text-zinc-400 text-xs font-mono uppercase tracking-widest text-center px-3 py-1 rounded-full bg-[var(--page)]/80 backdrop-blur-sm">
           &copy; {currentYear} · Designed and coded by Ashutosh Tiwari
         </p>
       </div>

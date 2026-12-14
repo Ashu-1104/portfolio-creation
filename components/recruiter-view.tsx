@@ -76,12 +76,12 @@ export function RecruiterView() {
       {/* floating button */}
       <motion.button
         onClick={openRecruiterView}
-        className="fixed left-4 bottom-4 z-40 inline-flex items-center gap-2 p-1.5 sm:pl-3 sm:pr-4 sm:py-2.5 rounded-full bg-[var(--panel)] border border-emerald-500/40 text-sm text-zinc-100 shadow-xl hover:border-emerald-500 transition-colors"
+        className="fixed left-4 bottom-4 z-40 inline-flex items-center gap-2 pl-2 pr-3 py-1.5 sm:pl-3 sm:pr-4 sm:py-2.5 rounded-full bg-[var(--panel)] border border-emerald-500/40 text-sm text-zinc-100 shadow-xl hover:border-emerald-500 transition-colors"
         initial={{ y: 80, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 2.6, type: 'spring', stiffness: 200, damping: 20 }}
         aria-label="Recruiter quick view"
       >
         <span className="w-7 h-7 rounded-full bg-emerald-500 text-zinc-950 flex items-center justify-center"><Briefcase size={14} /></span>
-        <span className="hidden sm:inline">Recruiter? 20-sec summary</span>
+        <span className="text-xs sm:text-sm">Recruiter? 20-sec summary</span>
       </motion.button>
 
       <AnimatePresence>

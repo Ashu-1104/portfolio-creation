@@ -4,6 +4,25 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* phones in "desktop site" mode are ~980px wide: give them the PC layout (PCs keep the normal 1024px) */
+@custom-variant lg {
+  @media (min-width: 64rem), (pointer: coarse) and (min-width: 60rem) {
+    @slot;
+  }
+}
+/* that 960-1023px phone range: compact PC nav so it fits */
+@custom-variant tight (@media (pointer: coarse) and (min-width: 60rem) and (max-width: 63.99rem));
+
+/* full-screen blocks; on phones in desktop site mode (wide page, phone-tall) capped to a laptop-shaped screen */
+:root {
+  --screen: 100svh;
+}
+@media (pointer: coarse) and (min-width: 60rem) {
+  :root {
+    --screen: min(100svh, 75vw);
+  }
+}
+
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-geist-sans), 'Geist Fallback';

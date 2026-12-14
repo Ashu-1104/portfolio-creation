@@ -38,9 +38,9 @@ export function DeveloperAbout() {
             I like products that are fast, secure and pleasant to use, and I enjoy owning them end to end: from the
             database and server to the last animation on the screen.
           </p>
-          <div className="grid sm:grid-cols-2 gap-3 pt-2">
+          <div className="grid grid-cols-2 gap-3 pt-2">
             {facts.map((f) => (
-              <div key={f.label} className="spotlight flex items-center gap-3 p-4 rounded-xl border border-zinc-800 bg-[var(--panel)]">
+              <div key={f.label} className="spotlight flex flex-col sm:flex-row items-start sm:items-center gap-3 p-4 rounded-xl border border-zinc-800 bg-[var(--panel)]">
                 <span className="w-9 h-9 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center flex-shrink-0">{f.icon}</span>
                 <span>
                   <span className="block font-mono text-[10px] text-zinc-500 uppercase tracking-widest">{f.label}</span>

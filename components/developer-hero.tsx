@@ -27,7 +27,7 @@ export function DeveloperHero() {
   const photoY = useTransform(scrollY, [0, 700], [0, reduceMotion ? 0 : 90]);
 
   return (
-    <section id="about" className="relative min-h-screen flex items-center justify-center pt-24 pb-32 px-6 overflow-hidden">
+    <section id="about" className="relative min-h-[var(--screen)] flex items-center justify-center pt-24 pb-32 px-6 overflow-hidden">
       {/* 3D point field that ripples around the mouse */}
       <HeroField />
 
@@ -128,7 +128,7 @@ export function DeveloperHero() {
             style={{ y: photoY }}
             className="relative flex justify-center"
           >
-            <div className="relative w-full max-w-[420px] h-[460px] lg:h-[520px]">
+            <div className="relative w-full max-w-[420px] h-[380px] sm:h-[460px] lg:h-[520px]">
               {/* my photo, tilting gently toward the mouse */}
               <CleanPhoto />
             </div>

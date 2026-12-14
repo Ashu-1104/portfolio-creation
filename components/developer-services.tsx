@@ -43,7 +43,7 @@ export function DeveloperServices() {
           <h2 className="font-mono text-emerald-500 text-sm tracking-widest uppercase">./services</h2>
           <Heading3D className="text-4xl font-bold text-zinc-100"><RevealText text="What I can do for you" /></Heading3D>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
           {services.map((s, i) => (
             <motion.div
               key={s.title}
@@ -53,10 +53,10 @@ export function DeveloperServices() {
               transition={{ duration: 0.8, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
               style={{ transformPerspective: 1000 }}
             >
-              <TiltCard className="group spotlight h-full p-6 rounded-2xl border border-zinc-800 bg-[var(--panel)] hover:border-emerald-500/40 transition-colors">
+              <TiltCard className="group spotlight h-full p-4 sm:p-6 rounded-2xl border border-zinc-800 bg-[var(--panel)] hover:border-emerald-500/40 transition-colors">
                 <div className="mb-6"><Icon3D size={64}>{s.icon}</Icon3D></div>
-                <h4 className="text-lg font-bold text-zinc-100 mb-2">{s.title}</h4>
-                <p className="text-sm text-zinc-400 leading-relaxed mb-5">{s.text}</p>
+                <h4 className="text-base sm:text-lg font-bold text-zinc-100 mb-2">{s.title}</h4>
+                <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed mb-5">{s.text}</p>
                 <div className="flex flex-wrap gap-1.5">
                   {s.tags.map((t) => (
                     <span key={t} className="px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 font-mono text-[10px] text-zinc-500 uppercase">{t}</span>
